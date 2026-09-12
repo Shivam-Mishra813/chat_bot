@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <div class="main-container">
+        <div class="first-div">
+            <div class="chatbot">
+                <div class="botlogo">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <h3>Chatbot</h3>
+            </div>
+            <button class="down-logo">
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+        </div>
+
+        <div class="second-div chat-body">
+            <div class="bot">
+                <div class="botlogo">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <div class="bot-text">
+                    <p>Hey there 👋<br>How  can i help you today?</p>
+                </div>
+            </div>
+            <!-- <div class="user-response">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti, saepe quisquam sit maxime natus eum?</p>
+            </div>
+            <div class="bot-response bot">
+                <div class="botlogo">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <div class="bot-text golgol">
+                    <div class="gol"></div>
+                    <div class="gol"></div>
+                    <div class="gol"></div>
+                </div>
+            </div> -->
+        </div>
+        <div class="third-div" >
+            <form id="form">
+                <textarea id="textarea" placeholder="Message..."></textarea>
+                <div class="attributes">
+                    <button type="button" id="mic">
+                        <i class="fa-solid fa-microphone-lines" ></i>
+                    </button>
+                    <button type="button" id="stop" style="display: none">
+                        <i class="fa-solid fa-circle-stop" ></i>
+                    </button>
+                    <button type="button" class="smile">
+                        <i class="fa-solid fa-face-smile" id="smile"></i>
+                    </button>
+                    <button type="button">
+                        <input type="file" accept="image/*,application/pdf" id="fileinput" hidden>
+                        <i class="fa-solid fa-paperclip" id="fileupload"></i>
+                    </button>
+                    <button id="submit" type="submit">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="botcircle">
+        <img src="./pngtree-smart-chatbot-cartoon-clipart-png-image_9015126 (1).png" id="botchobi">
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/emoji-mart@latest/dist/browser.js"></script>
+    <script src="./script.js"></script>
+    <script src="https://kit.fontawesome.com/e30a8908a2.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</body>
+</html>
